@@ -1,0 +1,3 @@
+The Parent/Guardian Name and Day Phone fields were added to the 2016 Kindergarten registration form to guarantee that some contact information is available to secretaries if the parent did not fill out any Student Contacts information. The registration form's contact fields are generically labeled "Parent/Guardian #1 Name", "Parent/Guardian #1 Day Phone", and similarly for #2. During the Approve Enrollment step, a dropdown menu will be added to allow secretaries to link Parent/Guardian #1 to either a Mother or Father (as it is displayed on the Demographics page).
+
+Some gender neutral names will be hard to guess, but we think this will be an acceptable margin of error.
